@@ -1,0 +1,13 @@
+# Claude Code 配置
+.claude/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
